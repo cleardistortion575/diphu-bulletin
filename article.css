@@ -1,0 +1,208 @@
+/* =========================================================
+   DIPHU BULLETIN — Article Page Styles (article.css)
+   ========================================================= */
+
+/* Article header section */
+.article-header {
+  max-width: 800px;
+  margin: var(--sp-4) auto 0;
+  padding: 0 var(--sp-3);
+}
+
+.article-meta-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: var(--sp-2) 0;
+}
+
+.article-headline {
+  font-family: var(--ff-serif);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: var(--sp-2);
+}
+
+.article-subheadline {
+  font-size: 18px;
+  font-style: italic;
+  color: var(--text-secondary);
+  font-family: var(--ff-sans);
+  font-weight: 400;
+  line-height: 1.6;
+  margin-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: var(--sp-3);
+}
+
+/* Author + share row */
+.article-byline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+  margin-bottom: var(--sp-3);
+}
+
+.byline-author {
+  display: flex;
+  flex-direction: column;
+}
+
+.byline-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.byline-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.share-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.share-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.share-btn {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  background: var(--white);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.share-btn:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+/* Featured Image */
+.article-featured-image {
+  max-width: 860px;
+  margin: 0 auto var(--sp-4);
+  padding: 0 var(--sp-3);
+}
+
+.featured-img-box {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(135deg, #1a2f5e 0%, #2a4a8f 100%);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Article body wrapper */
+.article-layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--sp-3) var(--sp-6);
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: var(--sp-4);
+  align-items: start;
+}
+
+/* Article Body */
+.article-body {
+  font-family: var(--ff-sans);
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.article-body .dateline {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.article-body p {
+  margin-bottom: var(--sp-3);
+}
+
+.article-body h3 {
+  font-family: var(--ff-sans);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: var(--sp-3) 0 var(--sp-2);
+}
+
+.article-body blockquote {
+  border-left: 3px solid var(--navy);
+  padding-left: var(--sp-2);
+  margin: var(--sp-3) 0;
+  font-family: var(--ff-serif);
+  font-size: 18px;
+  font-style: italic;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+/* In-article ad */
+.in-article-ad {
+  margin: var(--sp-4) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Article sidebar */
+.article-sidebar {
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+/* Related Articles */
+.related-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-3) var(--sp-6);
+  border-top: 1px solid var(--border);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+/* =========================================================
+   RESPONSIVE (Article)
+   ========================================================= */
+@media (max-width: 1024px) {
+  .article-layout { grid-template-columns: 1fr; }
+  .article-sidebar { position: static; }
+  .related-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .article-headline { font-size: 28px; }
+  .featured-img-box { height: 220px; }
+  .related-grid { grid-template-columns: 1fr; }
+  .article-byline { flex-direction: column; align-items: flex-start; }
+}

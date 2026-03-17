@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diphu Bulletin — Your Region. Your News.</title>
+  <meta name="description" content="Independent digital news platform covering Karbi Anglong and nearby regions. Community, culture, and development." />
+  <meta property="og:title" content="Diphu Bulletin — Your Region. Your News." />
+  <meta property="og:description" content="Clear, verified, and focused news from Karbi Anglong." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1a2f5e" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">
+      <span class="diamond">◆</span>
+      <span>DiPHU <strong>BULLETIN</strong></span>
+    </a>
+
+    <div class="nav-center">
+      <a href="index.html#politics">Politics</a>
+      <a href="index.html#crime">Crime</a>
+      <a href="index.html#development">Development</a>
+      <a href="index.html#culture">Culture</a>
+      <a href="index.html#local">Local</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="nav-icon-btn" id="searchToggle" aria-label="Open search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="index.html#politics">Politics</a>
+    <a href="index.html#crime">Crime</a>
+    <a href="index.html#development">Development</a>
+    <a href="index.html#culture">Culture</a>
+    <a href="index.html#local">Local</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay" role="search">
+    <div class="search-overlay-inner">
+      <input type="search" placeholder="Search Karbi Anglong news, events, and more…" aria-label="Search" />
+      <button class="search-btn">Search</button>
+      <button class="close-search" id="closeSearch" aria-label="Close search">✕</button>
+    </div>
+  </div>
+
+  <!-- ===== BREAKING NEWS TICKER ===== -->
+  <div class="ticker" role="marquee" aria-label="Breaking news">
+    <div class="ticker-badge">BREAKING</div>
+    <div class="ticker-track">
+      <div class="ticker-content">
+        <a href="article-bus-crash.html">Four killed, 10 injured as bus crashes into tree at Lakhijan in Karbi Anglong — March 14</a>
+        <a href="article.html">CM Himanta inaugurates ₹228 crore Khorsing-Terang flyover in Diphu — March 11</a>
+        <a href="article-cancer-centre.html">Diphu Cancer Care Centre dedicated to people of Karbi Anglong — March 11</a>
+        <a href="article-congress-resign.html">Over 150 Congress members resign en masse in Karbi Anglong — December 2025</a>
+        <a href="article-kaac-reshuffle.html">Assam govt reshuffles Karbi Anglong Autonomous Council leadership — February 2026</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DATE BAR ===== -->
+  <div class="date-bar">
+    <span id="currentDate">Tuesday, 17 March 2026</span>
+    <span>Karbi Anglong &amp; Nearby Regions</span>
+  </div>
+
+  <!-- ===== AD LEADERBOARD ===== -->
+  <div class="ad-leaderboard">
+    <div class="ad-label">Advertisement</div>
+    <div class="ad-placeholder">
+      <div class="ad-size">728×90</div>
+      <div class="ad-cta">Your business ad here — contact us</div>
+    </div>
+  </div>
+
+  <!-- ===== HERO FEATURED STORY ===== -->
+  <section class="hero-section" aria-label="Featured story">
+    <div class="hero-inner">
+      <div class="hero-image" aria-hidden="true" style="background:none; padding:0;">
+        <img src="assets/hero_flyover.png" alt="Khorsing-Terang Flyover inauguration" style="width:100%; height:100%; object-fit:cover; display:block;" />
+      </div>
+      <div class="hero-content">
+        <div class="hero-meta">
+          <span class="pill pill-development">Development</span>
+          <span>March 11, 2026</span>
+          <span>·</span>
+          <span>5 min read</span>
+        </div>
+        <h1 class="hero-headline">CM Himanta Biswa Sarma Inaugurates ₹228 Crore Khorsing-Terang Flyover, Dedicates ₹816 Crore Projects to Karbi Anglong</h1>
+        <p class="hero-excerpt">Chief Minister Himanta Biswa Sarma visited Karbi Anglong on March 11 to inaugurate and lay foundation stones for over 100 development projects worth more than ₹2,000 crore, marking what the government described as a historic day for the hill district.</p>
+        <a href="article.html" class="hero-link">Read Full Story →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH BAR ===== -->
+  <div class="search-section" role="search">
+    <div class="search-wrap">
+      <svg class="search-icon-inline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="search" placeholder="Search Karbi Anglong news, events, and more…" aria-label="Search articles" />
+      <button class="inline-search-btn">Search</button>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT AREA ===== -->
+  <div class="content-area">
+
+    <!-- Recent Articles -->
+    <main id="recent-articles">
+      <div class="section-header">
+        <span class="section-label">Recent Articles</span>
+        <a href="article.html" class="section-link">View all →</a>
+      </div>
+      <div class="articles-grid">
+
+        <!-- Card 1 — Article 2 -->
+        <a href="article-bus-crash.html" class="article-card" aria-label="Four Killed, Ten Injured as Bus Crashes Into Tree at Lakhijan">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_bus_accident.png" alt="Bus accident at Lakhijan" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-crime">Crime</span>
+            <h2 class="card-title">Four Killed, Ten Injured as Bus Crashes Into Tree at Lakhijan in Karbi Anglong</h2>
+            <div class="card-meta">March 14, 2026 · 3 min read</div>
+          </div>
+        </a>
+
+        <!-- Card 2 — Article 3 -->
+        <a href="article-kaac-reshuffle.html" class="article-card" aria-label="Assam Govt Reshuffles Karbi Anglong Autonomous Council Leadership">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_politics_council.png" alt="Karbi Anglong Autonomous Council" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-politics">Politics</span>
+            <h2 class="card-title">Assam Govt Reshuffles Karbi Anglong Autonomous Council Leadership in Key Administrative Changes</h2>
+            <div class="card-meta">February 1, 2026 · 3 min read</div>
+          </div>
+        </a>
+
+        <!-- Card 3 — Article 4 -->
+        <a href="article-bjp-election.html" class="article-card" aria-label="BJP Intensifies 2026 Election Push in Karbi Anglong">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_bjp_election.png" alt="BJP election meeting in Karbi Anglong" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-politics">Politics</span>
+            <h2 class="card-title">BJP Intensifies 2026 Election Push in Karbi Anglong as Cabinet Minister Pijush Hazarika Leads District Meetings</h2>
+            <div class="card-meta">January 8, 2026 · 4 min read</div>
+          </div>
+        </a>
+
+        <!-- Card 4 — Article 5 -->
+        <a href="article-congress-resign.html" class="article-card" aria-label="Over 150 Congress Leaders and Workers Resign en Masse in Karbi Anglong">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_congress_resign.png" alt="Congress mass resignation in Karbi Anglong" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-politics">Politics</span>
+            <h2 class="card-title">Over 150 Congress Leaders and Workers Resign en Masse in Karbi Anglong, Set to Join BJP</h2>
+            <div class="card-meta">December 6, 2025 · 4 min read</div>
+          </div>
+        </a>
+
+        <!-- Card 5 — Article 6 -->
+        <a href="article-cancer-centre.html" class="article-card" aria-label="Diphu Cancer Care Centre Inaugurated">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_cancer_centre.png" alt="Diphu Cancer Care Centre inauguration" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-development">Development</span>
+            <h2 class="card-title">Diphu Cancer Care Centre Inaugurated — Karbi Anglong Residents No Longer Need to Travel for Treatment</h2>
+            <div class="card-meta">March 11, 2026 · 3 min read</div>
+          </div>
+        </a>
+
+        <!-- Card 6 — Article 7 -->
+        <a href="article-sainik-school.html" class="article-card" aria-label="Sainik School to Come Up at Longbhoku">
+          <div class="card-image" aria-hidden="true" style="background:none; padding:0;">
+            <img src="assets/img_sainik_school.png" alt="Sainik School foundation stone laying" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          </div>
+          <div class="card-body">
+            <span class="pill pill-development">Development</span>
+            <h2 class="card-title">Sainik School to Come Up at Longbhoku in Karbi Anglong — Foundation Stone Laid at ₹365 Crore Cost</h2>
+            <div class="card-meta">March 11, 2026 · 3 min read</div>
+          </div>
+        </a>
+
+      </div><!-- /articles-grid -->
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+      <!-- Popular Articles -->
+      <div>
+        <div class="section-header">
+          <span class="section-label">Popular Articles</span>
+        </div>
+        <div class="popular-list">
+
+          <div class="popular-item">
+            <div class="popular-num">1</div>
+            <div class="popular-content">
+              <a href="article.html" class="popular-title">CM Himanta Inaugures ₹228 Crore Khorsing-Terang Flyover, Dedicates ₹816 Crore Projects to Karbi Anglong</a>
+              <div class="popular-meta">
+                <span class="pill pill-development">Development</span>
+                <span>Mar 11, 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="popular-item">
+            <div class="popular-num">2</div>
+            <div class="popular-content">
+              <a href="article-cancer-centre.html" class="popular-title">Diphu Cancer Care Centre Inaugurated — District Gets Its First Cancer Treatment Facility</a>
+              <div class="popular-meta">
+                <span class="pill pill-development">Development</span>
+                <span>Mar 11, 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="popular-item">
+            <div class="popular-num">3</div>
+            <div class="popular-content">
+              <a href="article-bjp-election.html" class="popular-title">BJP Intensifies 2026 Election Push in Karbi Anglong as Cabinet Minister Pijush Hazarika Leads Meetings</a>
+              <div class="popular-meta">
+                <span class="pill pill-politics">Politics</span>
+                <span>Jan 8, 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="popular-item">
+            <div class="popular-num">4</div>
+            <div class="popular-content">
+              <a href="article-congress-resign.html" class="popular-title">Over 150 Congress Leaders and Workers Resign en Masse in Karbi Anglong, Set to Join BJP</a>
+              <div class="popular-meta">
+                <span class="pill pill-politics">Politics</span>
+                <span>Dec 6, 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="popular-item">
+            <div class="popular-num">5</div>
+            <div class="popular-content">
+              <a href="article-kaac-reshuffle.html" class="popular-title">Assam Govt Reshuffles Karbi Anglong Autonomous Council Leadership in Key Administrative Changes</a>
+              <div class="popular-meta">
+                <span class="pill pill-politics">Politics</span>
+                <span>Feb 1, 2026</span>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /popular-list -->
+      </div>
+
+      <!-- Sidebar Ad -->
+      <div class="sidebar-ad">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-placeholder-rect">
+          <div class="ad-size">300×250</div>
+          <div class="ad-cta">Your business ad here — contact us</div>
+        </div>
+      </div>
+
+    </aside>
+  </div><!-- /content-area -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+
+      <!-- Col 1: Brand -->
+      <div>
+        <div class="footer-logo-text">◆ DiPHU <strong>BULLETIN</strong></div>
+        <div class="footer-tagline">Your Region. Your News.<br /><br />Independent digital news platform covering Karbi Anglong and nearby regions of Assam.</div>
+        <div class="footer-socials">
+          <!-- Instagram -->
+          <a href="#" class="footer-social-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="footer-social-btn" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Categories -->
+      <div>
+        <div class="footer-col-title">Categories</div>
+        <div class="footer-links">
+          <a href="index.html">Politics</a>
+          <a href="index.html">Crime</a>
+          <a href="index.html">Development</a>
+          <a href="index.html">Culture</a>
+          <a href="index.html">Local</a>
+        </div>
+      </div>
+
+      <!-- Col 3: Company -->
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="about.html#privacy">Privacy Policy</a>
+          <a href="contact.html#advertise">Advertise With Us</a>
+        </div>
+      </div>
+
+      <!-- Col 4: About Blurb -->
+      <div>
+        <div class="footer-col-title">About Diphu Bulletin</div>
+        <p class="footer-about-text">Diphu Bulletin is an independent digital news platform covering Karbi Anglong and nearby regions. Community. Culture. Development.</p>
+      </div>
+
+    </div><!-- /footer-grid -->
+
+    <div class="footer-bottom">
+      © 2026 Diphu Bulletin. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
